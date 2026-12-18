@@ -1,0 +1,5 @@
+{
+  "name": "hook-score",
+  "owner": { "name": "Ahla45pato-debug" },
+  "plugins": [{ "name": "hook-score", "source": "./" }]
+}
